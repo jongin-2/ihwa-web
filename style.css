@@ -195,6 +195,8 @@ background:color-mix(in srgb,var(--tint) var(--tint-mix),var(--tint-base));color
 .r-vis.panel{padding:clamp(28px,4vw,56px);border-radius:var(--r);background:color-mix(in srgb,var(--tint) calc(var(--row-mix) * 2),var(--tint-base))}
 .row.alt .r-vis.panel{background:var(--bg)}
 .row.dark{--text:#F4F4F4;--text-2:#B4B4B4;--frame:#3a3a3a;--no-mix:55%;background:color-mix(in srgb,var(--solid) var(--band-mix),var(--band-base));color:var(--text)}
+.row.dark[style*="--solid-d"] .r-no{color:var(--solid-d)}
+@media (prefers-color-scheme:dark){.row[style*="--solid-d"] .r-no{color:var(--solid-d)}}
 .row.dark+.row.dark{padding-top:0}
 .row.dark .r-vis.panel{background:rgba(255,255,255,.07)}
 .zoom{position:relative;display:block;width:100%;max-width:480px;overflow:hidden;border-radius:20px;background:var(--bg);box-shadow:0 20px 50px rgba(0,0,0,.18),0 0 0 1px rgba(0,0,0,.05)}
