@@ -154,9 +154,8 @@ background:color-mix(in srgb,var(--tint) var(--tint-mix),var(--tint-base));color
 /* 앱스토어 QR — PC에서만(휴대폰·터치 기기는 단추로 바로 감) */
 .cta{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .end .cta{justify-content:center}
-.qr{display:flex;align-items:center;gap:12px;padding:8px 14px 8px 8px;border-radius:18px;background:color-mix(in srgb,var(--on) 14%,transparent)}
+.qr{display:flex}
 .qr svg{width:92px;height:92px;padding:6px;background:#fff;border-radius:12px;fill:#111}
-.qr span{font-size:13px;font-weight:600;line-height:1.35;max-width:9em}
 @media (max-width:760px),(hover:none){.qr{display:none}}
 /* 출시 전 알롱: 폰 틀 대신 부분 확대 카드 + '개발 중' 안내(allong.my 공개판과 같은 자료) */
 .wip{font-size:12px;color:var(--text-2);text-align:center;margin:12px 0 0}.app-hero .wip{color:var(--on)}
